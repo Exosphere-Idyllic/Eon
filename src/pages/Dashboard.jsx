@@ -1,8 +1,8 @@
-import React, { useContext, useState } from 'react';
+import { useContext, useState } from 'react';
 import { AppContext } from '../context/AppContext';
 import Roadmap from '../components/Roadmap';
 import { 
-  LayoutDashboard, Milestone, FileText, Settings, LineChart, 
+  Milestone, FileText, Settings, LineChart, 
   CalendarRange, Download, Save, Plus, ExternalLink, ShieldCheck, 
   Info, Compass, Eye, MapPin, Mail, Phone, RefreshCw
 } from 'lucide-react';

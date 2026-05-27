@@ -1,6 +1,6 @@
-import React, { useContext } from 'react';
+import { useContext } from 'react';
 import { AppContext } from '../context/AppContext';
-import { CheckCircle2, Circle, ArrowRight, Activity, Calendar, Compass, BarChart } from 'lucide-react';
+import { CheckCircle2, Circle, Activity, Calendar, Compass, BarChart } from 'lucide-react';
 
 export default function Roadmap({ interactive = false }) {
   const { roadmapPhases, toggleRoadmapTask } = useContext(AppContext);

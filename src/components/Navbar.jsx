@@ -1,4 +1,4 @@
-import React, { useContext, useState } from 'react';
+import { useContext, useState } from 'react';
 import { AppContext } from '../context/AppContext';
 import { LayoutDashboard, LogOut, Menu, X, User } from 'lucide-react';
 import Logo from './Logo';
@@ -36,6 +36,12 @@ export default function Navbar({ currentView, setView }) {
           <a href="#about" onClick={() => handleNavClick('landing')} className="nav-link">Quiénes Somos</a>
           <a href="#services" onClick={() => handleNavClick('landing')} className="nav-link">Servicios</a>
           <a href="#roadmap" onClick={() => handleNavClick('landing')} className="nav-link">Roadmap</a>
+          <button
+            onClick={() => handleNavClick('pricing')}
+            className={`nav-link login-link${currentView === 'pricing' ? ' nav-link-active' : ''}`}
+          >
+            Productos
+          </button>
           
           {user ? (
             <>
@@ -70,6 +76,7 @@ export default function Navbar({ currentView, setView }) {
           <a href="#about" onClick={() => handleNavClick('landing')} className="mobile-nav-link">Quiénes Somos</a>
           <a href="#services" onClick={() => handleNavClick('landing')} className="mobile-nav-link">Servicios</a>
           <a href="#roadmap" onClick={() => handleNavClick('landing')} className="mobile-nav-link">Roadmap</a>
+          <button onClick={() => handleNavClick('pricing')} className="mobile-nav-link" style={{background:'none',border:'none',textAlign:'left',cursor:'pointer',padding:'0.5rem 0'}}>Productos</button>
           <hr className="menu-divider" />
           {user ? (
             <div className="mobile-auth-actions">
@@ -153,6 +160,10 @@ export default function Navbar({ currentView, setView }) {
         }
         .nav-link:hover {
           color: #ffffff;
+        }
+        .nav-link-active {
+          color: #ffffff !important;
+          font-weight: 700;
         }
         .login-link {
           background: none;

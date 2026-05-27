@@ -1,4 +1,4 @@
-import React, { useState, useContext, useEffect } from 'react';
+import { useState, useContext, useEffect } from 'react';
 import { AppContext } from '../context/AppContext';
 import { Mail, Lock, User, Building, ArrowRight, ShieldCheck } from 'lucide-react';
 
@@ -20,11 +20,7 @@ export default function Auth({ initialMode = 'login', setView }) {
     }
   }, [user, setView]);
 
-  // Sync state if initialMode changes
-  useEffect(() => {
-    setIsLogin(initialMode === 'login');
-    setError('');
-  }, [initialMode]);
+
 
   const handleSubmit = (e) => {
     e.preventDefault();
@@ -46,7 +42,7 @@ export default function Auth({ initialMode = 'login', setView }) {
           register(name, company, email, password);
         }
         setView('dashboard');
-      } catch (err) {
+      } catch {
         setError('Ocurrió un error en la autenticación.');
       } finally {
         setLoading(false);

@@ -1,0 +1,43 @@
+/* Flowchart section */
+.flowchart-section {
+  padding: 2.5rem;
+  margin-bottom: 3rem;
+}
+
+.flowchart-section .section-title {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.flowchart-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.5rem;
+}
+
+.phase-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 1.75rem 1.25rem;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  position: relative;
+}
+
+.phase-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(87, 110, 242, 0.2);
+}
+
+.phase-icon {
+  font-size: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+.phase-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+}

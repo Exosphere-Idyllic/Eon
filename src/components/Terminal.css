@@ -1,0 +1,30 @@
+/* Terminal component styling */
+.terminal-container {
+  background: rgba(0, 0, 0, 0.85);
+  color: #00ff00;
+  font-family: var(--mono, 'Courier New', monospace);
+  padding: 1.5rem;
+  border-radius: 8px;
+  min-height: 200px;
+  overflow-y: auto;
+  position: relative;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.terminal-line {
+  line-height: 1.4;
+  white-space: pre-wrap;
+}
+
+.cursor {
+  display: inline-block;
+  width: 1ch;
+  background: #00ff00;
+  animation: blink 1s steps(2, start) infinite;
+  margin-left: 2px;
+}
+
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}

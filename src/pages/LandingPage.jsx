@@ -1,9 +1,10 @@
-import React, { useContext } from 'react';
+import { useContext } from 'react';
+import { ArrowRight, Compass, Eye, Mail, Phone, MapPin } from 'lucide-react';
 import { AppContext } from '../context/AppContext';
 import Services from '../components/Services';
 import Roadmap from '../components/Roadmap';
 import Logo from '../components/Logo';
-import { ArrowRight, Compass, Eye, Mail, Phone, MapPin, Calendar, CheckCircle } from 'lucide-react';
+import Terminal from '../components/Terminal';
 
 export default function LandingPage({ setView }) {
   const { companyData, user } = useContext(AppContext);
@@ -34,7 +35,7 @@ export default function LandingPage({ setView }) {
             </div>
             <h1 className="hero-eon-title">Eon</h1>
             <p className="hero-subtitle">
-              CTO Fraccionario y consultoría de tecnología estratégica. Acompañamos a startups y scaleups a escalar software, optimizar costes de nube y estructurar equipos ágiles de alto desempeño.
+              Dirección tecnológica estratégica (CTO Fraccional) y soluciones integrales de TI en el Ecuador. Unificamos Aseguramiento de Calidad (QA), Ciberseguridad y Pentesting, Consultoría de Código e Infraestructura de Hardware para PyMEs y emprendimientos digitales.
             </p>
             <div className="hero-actions">
               <button onClick={handleCtaClick} className="btn btn-primary">
@@ -47,29 +48,7 @@ export default function LandingPage({ setView }) {
             </div>
           </div>
           
-          <div className="hero-graphic float-animation">
-            <div className="glass-panel graphic-card">
-              <div className="graphic-header">
-                <span className="dot red"></span>
-                <span className="dot yellow"></span>
-                <span className="dot green"></span>
-                <span className="graphic-title">Eon_Scaleup.json</span>
-              </div>
-              <div className="graphic-body">
-                <pre><code>{`{
-  "project": "Eon_Scaleup",
-  "cto": "Fractional_Active",
-  "velocity": "1.4x_Increase",
-  "costSavings": "24.5%",
-  "cloudStatus": "Highly_Scalable",
-  "metrics": {
-    "uptime": "99.99%",
-    "teamHealth": "Excellent"
-  }
-}`}</code></pre>
-              </div>
-            </div>
-          </div>
+          <Terminal />
         </div>
       </header>
 
